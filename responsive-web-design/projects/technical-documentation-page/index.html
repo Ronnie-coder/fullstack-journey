@@ -1,0 +1,67 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Technical Documentation Page</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+
+  <body>
+    <nav id="navbar">
+    <header>JS Documentation</header>
+    <a class="nav-link" href="#Introduction">Introduction</a>
+    <a class="nav-link" href="#Variables">Variables</a>
+    <a class="nav-link" href="#Data_Types">Data Types</a>
+    <a class="nav-link" href="#Functions">Functions</a>
+    <a class="nav-link" href="#Control_Flow">Control Flow</a>
+  </nav>
+
+  <main id="main-doc">
+
+    <section class="main-section" id="Introduction">
+      <header>Introduction</header>
+      <p>JavaScript is a high-level, dynamic, and interpreted programming language primarily used to build interactive web applications.</p>
+      <p>It runs on the client side inside the browser as well as on the server side using runtime environments like Node.js.</p>
+      <code>console.log("Hello, World!");</code>
+    </section>
+
+    <section class="main-section" id="Variables">
+      <header>Variables</header>
+      <p>Variables are containers used for storing data values in JavaScript.</p>
+      <p>Modern JavaScript provides three main keywords to declare variables depending on scope and mutability requirements:</p>
+      <ul>
+        <li><code>var</code> - Declares a function-scoped variable (legacy).</li>
+        <li><code>let</code> - Declares a block-scoped reassignable variable.</li>
+        <li><code>const</code> - Declares a block-scoped read-only constant.</li>
+      </ul>
+      <code>const speedOfLight = 299792458;</code>
+    </section>
+
+    <section class="main-section" id="Data_Types">
+      <header>Data Types</header>
+      <p>JavaScript is dynamically typed, meaning variables do not require explicit type declarations at creation time.</p>
+      <p>The primitive types include string, number, bigint, boolean, undefined, symbol, and null.</p>
+      <code>let userAge = 25;</code>
+    </section>
+
+    <section class="main-section" id="Functions">
+      <header>Functions</header>
+      <p>Functions are reusable blocks of code designed to perform a specific task when called or invoked.</p>
+      <p>They can take inputs called parameters and return an output value using the <code>return</code> statement.</p>
+      <ul>
+        <li>Function Declarations</li>
+        <li>Arrow Functions</li>
+      </ul>
+      <code>const add = (a, b) => a + b;</code>
+    </section>
+
+    <section class="main-section" id="Control_Flow">
+      <header>Control Flow</header>
+      <p>Control flow structures direct the order in which statements are executed in a program based on conditional checks.</p>
+      <p>Common control structures include conditional statements and loops like <code>if...else</code>, <code>switch</code>, and <code>for</code> loops.</p>
+      <code>if (isLoggedIn) { redirectUser(); }</code>
+    </section>
+
+  </main>
+  </body>
+</html>

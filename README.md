@@ -27,6 +27,7 @@ Each certification has its own folder:
 | Project | What it shows |
 | --- | --- |
 | [Product Landing Page](responsive-web-design/projects/product-landing-page) | Fixed header, Flexbox layout, email form, embedded video, media query for phones |
+| [Technical Documentation Page](responsive-web-design/projects/technical-documentation-page) | Fixed sidebar nav, anchor links to sections, code snippets, media query that moves the nav on top for phones |
 
 ## Why
 
